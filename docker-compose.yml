@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  viewer:
+    build: .
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
+
+  # sender1:
+  #   build: ./sender
+  #   environment:
+  #     - VIEWER_URL=http://viewer:5000/upload_frame/cam1
+  #   volumes:
+  #     - ./sample.mp4:/app/sample.mp4
