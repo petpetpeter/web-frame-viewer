@@ -2,6 +2,8 @@
 
 This project provides a FastAPI-based server for viewing live MJPEG streams from multiple channels, and a simple sender script to stream frames from a video file.
 
+**Note:** Use this project if you have problems with `cv2.imshow` or GUI access (e.g., running on a server or headless environment). The web-based viewer lets you see frames in your browser without needing a local GUI.
+
 ![Frame Viewer Screenshot](./screenshot.png)
 
 ## Features
